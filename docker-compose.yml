@@ -1,0 +1,9 @@
+services:
+  cron-runner:
+    build: .
+    container_name: cron-runner
+    volumes:
+      - ./scripts:/scripts
+      - ./logs:/logs
+      - ./setup-once:/setup-once:ro
+    restart: unless-stopped

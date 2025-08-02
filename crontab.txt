@@ -1,0 +1,5 @@
+* * * * * root bash /runner.sh /scripts/minutely >> /logs/minutely.log 2>&1
+0 * * * * root bash /runner.sh /scripts/hourly >> /logs/hourly.log 2>&1
+0 0 * * * root bash /runner.sh /scripts/daily >> /logs/daily.log 2>&1
+0 0 * * 0 root bash /runner.sh /scripts/weekly >> /logs/weekly.log 2>&1
+0 0 1 * * root bash /runner.sh /scripts/monthly >> /logs/monthly.log 2>&1
